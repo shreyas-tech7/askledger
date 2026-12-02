@@ -2,6 +2,18 @@
 
 One line per choice: the options, the pick and the reason.
 
+---
+
+## D-001: December 2026 cleanup
+- Date: 2026-12-02
+- Status: Accepted
+- Decision: December 2026 cleanup: standard files, CI checks, fixes listed in PR
+- Why: Every repo should carry the same agent rules, runbook, secret scan and required-files check, so any agent can pick it up safely.
+- Options we skipped: Leave the repo as it was. Rewrite the docs from scratch (loses good existing content).
+- Undo cost: low. Revert the merge commit.
+
+## Earlier decisions
+
 - 2026-11-21 Name: `askledger` (backup `ledgerql`). PyPI and npm both answered 404 for askledger today, and no well-known GitHub project uses the name. It matches the repo, so no rename step.
 - 2026-11-21 Branch: the brief asked for `claude/build-askledger`, but this session may push only to `claude/project-thread-kyehoy`. Picked the allowed branch, so pushes work.
 - 2026-11-21 Database: one invented coffee roaster ("Juniper Lane Coffee"), 18 months (2025-01 to 2026-06), seed 2026. A coffee shop has every table the brief names and is easy to explain.
