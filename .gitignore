@@ -10,3 +10,9 @@ logs/
 graphify-out/
 .env
 *.db-journal
+.env.*
+!.env.example
+node_modules/
+settings.local.json
+*.pem
+*.key

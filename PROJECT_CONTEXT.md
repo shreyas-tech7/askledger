@@ -44,5 +44,13 @@ Python 3.11+, standard library `sqlite3`, pytest, ruff. No SQL parser. No runtim
 superpowers test-driven-development, systematic-debugging, verification-before-completion,
 requesting-code-review. Ponytail style (small plain code) by hand.
 
+## Next work
+- Run record mode against a free provider and regenerate the README.
+- Finish the human checks in the README.
+- Tag v0.1.0 after they pass.
+
+## Agent rules
+See AGENTS.md.
+
 ## Do not read
 `.venv/`, `src/askledger/data/ledger.db` (binary), `docs/build/BUILD_PROMPT.md` unless resuming.

@@ -161,6 +161,30 @@ To record a real model, set `ASKLEDGER_LLM_BASE_URL`, `ASKLEDGER_LLM_MODEL` and 
 
 A transcript of a real terminal session with the template baseline is in [docs/DEMO.md](docs/DEMO.md). The results page [docs/index.html](docs/index.html) opens from disk.
 
+## Test, lint and deploy
+
+- Test: `./init.sh` lints, checks links and runs every test offline.
+- Hostile suite: `askledger hostile` sends every attack straight to the safety layer.
+- Generated files: `askledger readme --check` fails if the README tables or the results page are stale.
+- Deploy: there is nothing to deploy. See [RUNBOOK.md](RUNBOOK.md).
+
+## Environment variables
+
+Record mode reads these. Offline replay needs none. See [.env.example](.env.example).
+
+- `ASKLEDGER_LLM_BASE_URL`: the https endpoint.
+- `ASKLEDGER_LLM_MODEL`: the model name.
+- `ASKLEDGER_LLM_API_KEY`, `GROQ_API_KEY`, `OPENROUTER_API_KEY`: the key. The first one set wins.
+- `ASKLEDGER_LOG`: an optional answer log file.
+
+## Folder map
+
+- `src/askledger/`: the safety layer, schema linking, templates, the LLM generator and the pipeline.
+- `src/askledger/data/`: the synthetic database, the questions and the hostile suite.
+- `tests/`: offline tests.
+- `results/`: evaluation output.
+- `evals/`: safety layer cases.
+
 ## Limits
 
 - The database is synthetic and small. Real ledgers have more tables, worse names and years of history.
